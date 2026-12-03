@@ -1,13 +1,13 @@
-# DQ Core
+# About DQ Core
 
-DQ Core is where [Daryl Quezon](https://github.com/dquezon), a full-stack developer in Cebu, Philippines 🇵🇭, plans, builds, tests and ships web, desktop and mobile apps.
+DQ Core is run by [Daryl Quezon](https://github.com/dquezon), a full-stack developer who loves to code and enjoys turning ideas into things people use every day.
 
 ## 🧩 What DQ Core builds
 
-- 🌐 **Web apps:** full-stack apps with Laravel, Inertia and React, with dashboards, role-based access, two-factor sign-in and passkeys, PDF and Excel reports, and cloud file storage.
-- 🖥️ **Desktop apps:** Windows apps in C# with .NET MAUI Blazor Hybrid that work with local hardware such as fingerprint readers, sync with web APIs, and ship with an installer.
-- 📱 **Mobile apps:** cross-platform apps with Expo and React Native, backed by Supabase.
-- ✨ **Websites:** fast, statically rendered sites with Next.js, like [dquezon.com](https://dquezon.com).
+- 🌐 **Web apps**
+- 🖥️ **Desktop apps**
+- 📱 **Mobile apps**
+- ✨ **Websites**
 
 ## 🔒 About the repositories
 
@@ -17,7 +17,6 @@ Most of the work here is internal business software, so the repositories are pri
 
 Have a project in mind? Reach out.
 
-[![Website](https://img.shields.io/badge/Website-dquezon.com-ED2939?style=for-the-badge&logo=googlechrome&logoColor=white)](https://dquezon.com)
 [![Email](https://img.shields.io/badge/Email-me@dquezon.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:me@dquezon.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-in%2Fdquezon-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/dquezon)
 [![X](https://img.shields.io/badge/X-@drylqzon-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/drylqzon)

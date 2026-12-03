@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/dqcore/.github/HEAD/profile/dqcore-red-transparent.png" alt="DQ Core" width="220">
+</p>
+
 # About DQ Core
 
 DQ Core is run by [Daryl Quezon](https://github.com/dquezon), a full-stack developer who loves to code and enjoys turning ideas into things people use every day.

@@ -1,7 +1,5 @@
 # DQ Core
 
-**Reliable, easy-to-use software, from the database to the screen.**
-
 DQ Core is where [Daryl Quezon](https://github.com/dquezon), a full-stack developer in Cebu, Philippines 🇵🇭, plans, builds, tests and ships web, desktop and mobile apps.
 
 ## 🧩 What DQ Core builds

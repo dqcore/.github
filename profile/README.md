@@ -11,13 +11,6 @@ DQ Core is where [Daryl Quezon](https://github.com/dquezon), a full-stack develo
 - 📱 **Mobile apps:** cross-platform apps with Expo and React Native, backed by Supabase.
 - ✨ **Websites:** fast, statically rendered sites with Next.js, like [dquezon.com](https://dquezon.com).
 
-## ✅ How the work gets done
-
-- **Typed and consistent:** TypeScript across the front end, with Larastan, Pint, ESLint and Prettier keeping the code clean.
-- **Tested:** Pest, PHPUnit and xUnit suites, plus lint checks, run in GitHub Actions on pushes and pull requests.
-- **Secure sign-in:** Laravel Fortify with two-factor authentication and passkeys, plus role-based permissions.
-- **Shipped, not just built:** web apps run on Laravel Cloud, and desktop apps ship as versioned releases with an installer.
-
 ## 🔒 About the repositories
 
 Most of the work here is internal business software, so the repositories are private and their details stay confidential. Public projects will be listed here as they're released.

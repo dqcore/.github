@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/dqcore/.github/HEAD/profile/dqcore-red-transparent.png" alt="DQ Core" width="220">
+  <a href="https://www.dquezon.com"><img src="https://raw.githubusercontent.com/dqcore/.github/HEAD/profile/dqcore-red-transparent.png" alt="DQ Core" width="300"></a>
 </p>
 
 # About DQ Core

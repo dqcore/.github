@@ -6,16 +6,6 @@
 
 DQ Core is run by [Daryl Quezon](https://github.com/dquezon), a full-stack developer who loves to code and enjoys turning ideas into things people use every day.
 
-## 🧩 What DQ Core builds
-
-- 🌐 **Web apps**
-- 🖥️ **Desktop apps**
-- 📱 **Mobile apps**
-- ✨ **Websites**
-
-## 🔒 About the repositories
-
-Most of the work here is internal business software, so the repositories are private and their details stay confidential. Public projects will be listed here as they're released.
 
 ## 📫 Get in touch
 
